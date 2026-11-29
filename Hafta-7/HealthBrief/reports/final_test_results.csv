@@ -1,0 +1,13 @@
+test,result,error,note
+Model Loading,PASS,,Device: cuda; precision: bf16_autocast
+Configuration Integrity,PASS,,
+Holdout Integrity,PASS,,
+Data Leakage,PASS,,
+Reference Availability,PASS,,
+Prediction Count,PASS,,
+Metric Validity,PASS,,
+ROUGE Reproducibility,PASS,,
+Generation Length,PASS,,
+Repetition Metrics,PASS,,
+Adapter Reload,PASS,,Validation sample 7; device=cuda; precision=bf16_autocast; empty_output=False; eos=False; reached_max_length=True; Structural inference only; scientific coherence requires human review.
+Report Consistency,PASS,,

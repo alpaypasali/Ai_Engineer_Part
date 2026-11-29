@@ -1,0 +1,42 @@
+check,status,observed,expected,split,sample_id,device,precision,model_loading_seconds,single_prediction_seconds
+adapter_config.json,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+adapter_model.safetensors,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+model_loaded,PASS,PeftModelForSeq2SeqLM,PEFT model,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+base_revision,PASS,0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab,0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+base_model,PASS,google/flan-t5-small,google/flan-t5-small,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+adapter_path,PASS,models/healthbrief_best_adapter,models/healthbrief_best_adapter,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+eval_mode,PASS,False,False,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+frozen_parameters,PASS,0,0,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+saved_tokenizer,PASS,/home/pasali/Desktop/Data/AI-Engineer/Hafta-7/HealthBrief/models/healthbrief_best_adapter,/home/pasali/Desktop/Data/AI-Engineer/Hafta-7/HealthBrief/models/healthbrief_best_adapter,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+max_input_length,PASS,512,512,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+precision,PASS,bf16_autocast,bf16_autocast,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+source_selection_v1,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+source_token_limit,PASS,512,1-512,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+notebook_input_ids_match,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+notebook_attention_mask_match,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_max_length,PASS,256,256,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_max_new_tokens,PASS,None,None,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_num_beams,PASS,1,1,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_repetition_penalty,PASS,1.0,1.0,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_no_repeat_ngram_size,PASS,3,3,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_do_sample,PASS,False,False,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_forced_eos_token_id,PASS,None,None,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_use_cache,PASS,None,None,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_precision,PASS,torch.bfloat16,bf16_autocast,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+predict_source_length,PASS,512,512,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generated_summary,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+requires_review,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+result_config,PASS,C,C,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+result_model,PASS,google/flan-t5-small,google/flan-t5-small,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generated_token_count,PASS,255,255,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+eos_generated,PASS,False,False,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+eos_before_limit,PASS,False,False,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+reached_max_length,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+repeated_trigram_ratio,PASS,0.0,0.0,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+empty_output,PASS,False,False,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+generation_length_limit,PASS,256,<=256 including decoder start,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+empty_string,PASS,ValueError,ValueError,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+whitespace,PASS,ValueError,ValueError,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+none_input,PASS,TypeError,TypeError,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+valid_input,PASS,True,True,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861
+long_input,PASS,512,1-512 after source selection,validation,7,cuda,bf16_autocast,0.6261253029997533,5.232942623999861

@@ -1,0 +1,25 @@
+category,component,source,expected,observed,status,note
+evaluation,zero_shot_rougeL,saved_csv,3.746519,3.7465185714406353,PASS,
+evaluation,lora_rougeL,saved_csv,14.359853,14.359852769589338,PASS,
+evaluation,observed_difference,saved_csv,10.605737,10.605736731671724,PASS,
+evaluation,bootstrap_iterations,saved_csv,1000,1000,PASS,
+evaluation,ci_lower,saved_csv,9.940739,9.940739218357008,PASS,
+evaluation,ci_upper,saved_csv,11.230661,11.23066139215202,PASS,
+evaluation,lora_wins,saved_csv,98,98,PASS,
+reproducibility,Dataset Revision,saved_configuration_and_artifacts,144e9c785e3a309da804eb6786feb38e6596f390,144e9c785e3a309da804eb6786feb38e6596f390,PASS,Recorded metadata and artifact availability check
+reproducibility,Base Model Revision,saved_configuration_and_artifacts,0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab,0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab,PASS,Recorded metadata and artifact availability check
+reproducibility,Loaded Base Revision,saved_configuration_and_artifacts,0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab,0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab,PASS,Recorded metadata and artifact availability check
+reproducibility,Adapter Checkpoint,saved_configuration_and_artifacts,checkpoint-96,checkpoint-96,PASS,Recorded metadata and artifact availability check
+reproducibility,Adapter Files,saved_configuration_and_artifacts,True,True,PASS,Recorded metadata and artifact availability check
+reproducibility,Saved Tokenizer,saved_configuration_and_artifacts,True,True,PASS,Recorded metadata and artifact availability check
+reproducibility,Source Selection,saved_configuration_and_artifacts,V1,V1,PASS,Recorded metadata and artifact availability check
+reproducibility,Seed,saved_configuration_and_artifacts,42,42,PASS,Recorded metadata and artifact availability check
+reproducibility,Training Precision,saved_configuration_and_artifacts,bf16_mixed_precision,bf16_mixed_precision,PASS,Recorded metadata and artifact availability check
+reproducibility,Inference Precision,saved_configuration_and_artifacts,bf16_autocast,bf16_autocast,PASS,Recorded metadata and artifact availability check
+reproducibility,Generation Config C,saved_configuration_and_artifacts,True,True,PASS,Recorded metadata and artifact availability check
+reproducibility,Model Environment Recorded,saved_configuration_and_artifacts,True,True,PASS,Recorded metadata and artifact availability check
+limitation,Historical Training Revision,day_03_lora_training,Explicit revision pinning during training,Revision was not explicitly pinned during training,UNVERIFIED,Exact historical training revision cannot be guaranteed.
+limitation,Historical Dataset Revision,dataset_metadata,Revision pinned before initial sampling,Revision recorded after initial sampling,UNVERIFIED,Recorded revision does not prove initial download provenance.
+limitation,FP32 vs BF16 Generation,day_04_peft_inference_factuality,Identical token sequences across precision modes,17/20 identical; 3/20 different,LIMITATION,Cross-precision token equality is not guaranteed.
+documentation,Recorded use_cache,technical_report,None,True,FAIL,Stored value and runtime default behavior are distinct.
+documentation,Recorded use_cache,model_card,None,,UNVERIFIED,Stored value and runtime default behavior are distinct.
