@@ -1,0 +1,12 @@
+field,evaluation_unit,total_records,available_records,missing_records,coverage_rate
+menu.nm,item,254,254,0,100.0
+menu.cnt,item,254,254,0,100.0
+menu.unitprice,item,254,254,0,100.0
+menu.price,item,254,254,0,100.0
+menu.discountprice,item,254,254,0,100.0
+sub_total.subtotal_price,document,100,66,34,66.0
+sub_total.tax_price,document,100,44,56,44.0
+sub_total.service_price,document,100,14,86,14.0
+total.total_price,document,100,97,3,97.0
+total.cashprice,document,100,54,46,54.0
+total.changeprice,document,100,55,45,55.0

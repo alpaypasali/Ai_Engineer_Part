@@ -1,0 +1,15 @@
+cord_field,receiptparse_field,data_type,reference_status
+menu.nm,items.name,String,MAPPED
+menu.cnt,items.quantity,Decimal / null,MAPPED
+menu.unitprice,items.unit_price,Decimal / null,MAPPED
+menu.price,items.line_total,Decimal / null,MAPPED
+menu.discountprice,items.discount,Decimal / null,MAPPED
+sub_total.subtotal_price,subtotal,Decimal / null,MAPPED
+sub_total.tax_price,tax,Decimal / null,MAPPED
+sub_total.service_price,service_charge,Decimal / null,MAPPED
+sub_total.discount_price,discount_total,Decimal / null,MAPPED
+total.total_price,total,Decimal / null,MAPPED
+total.cashprice,payment.cash_amount,Decimal / null,MAPPED
+total.changeprice,payment.change_amount,Decimal / null,MAPPED
+,receipt_date,String / null,NO_RELIABLE_GOLD
+,currency,String / null,NO_RELIABLE_GOLD

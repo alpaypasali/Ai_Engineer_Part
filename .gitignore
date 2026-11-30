@@ -2,7 +2,7 @@
 **/data/*.csv
 **/data/**/*.csv
 *.parquet
-
+**/data/receiptparse_sampled
 # Python
 __pycache__/
 *.pyc

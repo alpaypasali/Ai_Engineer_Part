@@ -1,0 +1,244 @@
+{
+    "$defs": {
+        "PaymentDetails": {
+            "additionalProperties": false,
+            "properties": {
+                "cash_amount": {
+                    "anyOf": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Cash Amount"
+                },
+                "change_amount": {
+                    "anyOf": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Change Amount"
+                }
+            },
+            "title": "PaymentDetails",
+            "type": "object"
+        },
+        "ReceiptItem": {
+            "additionalProperties": false,
+            "properties": {
+                "name": {
+                    "minLength": 1,
+                    "title": "Name",
+                    "type": "string"
+                },
+                "quantity": {
+                    "anyOf": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Quantity"
+                },
+                "unit_price": {
+                    "anyOf": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Unit Price"
+                },
+                "line_total": {
+                    "anyOf": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Line Total"
+                },
+                "discount": {
+                    "anyOf": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Discount"
+                }
+            },
+            "required": [
+                "name"
+            ],
+            "title": "ReceiptItem",
+            "type": "object"
+        }
+    },
+    "additionalProperties": false,
+    "properties": {
+        "receipt_date": {
+            "anyOf": [
+                {
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Receipt Date"
+        },
+        "currency": {
+            "anyOf": [
+                {
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Currency"
+        },
+        "items": {
+            "items": {
+                "$ref": "#/$defs/ReceiptItem"
+            },
+            "title": "Items",
+            "type": "array"
+        },
+        "subtotal": {
+            "anyOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Subtotal"
+        },
+        "tax": {
+            "anyOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Tax"
+        },
+        "service_charge": {
+            "anyOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Service Charge"
+        },
+        "discount_total": {
+            "anyOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Discount Total"
+        },
+        "total": {
+            "anyOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "pattern": "^(?!^[-+.]*$)[+-]?0*\\d*\\.?\\d*$",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Total"
+        },
+        "payment": {
+            "$ref": "#/$defs/PaymentDetails"
+        }
+    },
+    "required": [
+        "items"
+    ],
+    "title": "ReceiptDocument",
+    "type": "object"
+}

@@ -1,0 +1,7 @@
+test_name,status,details
+Sample Integrity,PASS,80 development and 20 validation; no test split
+Document ID Uniqueness,PASS,100 unique document IDs
+Split Leakage,PASS,Image hashes recomputed; exact split overlap = 0
+Ground Truth Validity,PASS,100 valid and aligned ground truth objects
+Input Validity,PASS,100 non-empty inputs; reference text and input schema verified
+Schema Validity,PASS,2 valid examples accepted; 7 invalid examples rejected

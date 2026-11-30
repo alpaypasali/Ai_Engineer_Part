@@ -1,0 +1,18 @@
+component,version_or_value
+python,3.14.4
+operating_system,Linux
+os_release,7.0.0-44-generic
+architecture,x86_64
+python_executable,/home/pasali/anaconda3/envs/myenv/bin/python
+conda_environment,myenv
+datasets,5.1.0
+huggingface_hub,1.33.0
+pandas,3.0.3
+numpy,2.5.4
+matplotlib,3.11.0
+Pillow,12.2.0
+pydantic,2.13.4
+json,Python Standard Library
+decimal,Python Standard Library
+hashlib,Python Standard Library
+seed,42

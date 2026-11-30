@@ -1,0 +1,28 @@
+component,value
+dataset_name,naver-clova-ix/cord-v2
+dataset_revision,7f0115a4b758a71d6473b8d085751692da2fef98
+dataset_license,cc-by-4.0
+dataset_source,https://huggingface.co/datasets/naver-clova-ix/cord-v2
+original_source,https://github.com/clovaai/cord
+original_train_size,800
+original_validation_size,100
+original_test_size,100
+original_total_size,1000
+sampled_train_size,80
+sampled_validation_size,20
+sampled_total_size,100
+columns,"[""image"", ""ground_truth""]"
+features,"{""image"": {""decode"": false, ""_type"": ""Image""}, ""ground_truth"": {""dtype"": ""string"", ""_type"": ""Value""}}"
+storage_format,Parquet
+image_formats,PNG
+image_modes,RGB
+ground_truth_format,JSON string
+ground_truth_keys,"dontcare, gt_parse, meta, repeating_symbol, roi, valid_line"
+sampling_method,Random sampling without replacement
+image_hash_method,SHA-256 of dimensions and RGB pixel bytes
+missing_original_image_ids,0
+unique_document_ids,100
+duplicate_images,0
+train_validation_overlap,0
+seed,42
+test_split_loaded,False
