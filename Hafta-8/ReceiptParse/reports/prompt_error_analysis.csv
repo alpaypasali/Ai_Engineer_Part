@@ -1,0 +1,402 @@
+document_id,prompt_type,receipt_text,raw_response,error_type,field,reference_value,predicted_value,description,review_status
+validation_2,zero_shot,"1
+S-Ovaltine 50%
+20,000
+20,000
+PB1: 1,818
+Subtotal: 18,181
+Total: 20,000
+Cash: 100,000
+CHANGE: 80,000
+10% Tax Included","```json
+{
+  ""products"": [
+    {
+      ""name"": ""S-Ovaltine 50%"",
+      ""quantity"": 1,
+      ""price"": 20000
+    }
+  ],
+  ""sub_total"": 18181,
+  ""total"": 20000,
+  ""cash_paid"": 100000,
+  ""change"": 80000,
+  ""tax_rate"": 10,
+  ""tax_amount"": 1818
+}
+```",Invalid JSON,,,,Expecting value: line 1 column 1 (char 0),confirmed
+validation_84,zero_shot,"1 x
+HAZELNUT CHOCO MT (R)
+24,000
+PEARL (R)
+4,000
+1 x
+HAZELNUT CHOCO MT (R)
+24,000
+SUB TOTAL 52,000
+TOTAL SALES 52,000
+TOTAL ITEMS 2
+DEBIT BCA 52,000","```json
+{
+  ""items"": [
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": 1,
+      ""price"": 24000
+    },
+    {
+      ""name"": ""PEARL (R)"",
+      ""quantity"": 1,
+      ""price"": 4000
+    },
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": 1,
+      ""price"": 24000
+    }
+  ],
+  ""sub_total"": 52000,
+  ""total_sales"": 52000,
+  ""total_items"": 2,
+  ""payment_method"": ""DEBIT BCA"",
+  ""amount_paid"": 52000
+}
+```",Invalid JSON,,,,Expecting value: line 1 column 1 (char 0),confirmed
+validation_35,zero_shot,"1
+BLACK PEPPER MEATBALL
+76,500
+1
+QUARTO FORMANGGI PASTA
+82,500
+1
+GREEN TEA WITH CRUMBLE
+56,000
+2
+ORIGINAL BREWED TEA
+46,000
+SUBTTL 261,000
+SVC CHG 6% 15,660
+PB1 10% 27,666
+TOTAL 304,326","```json
+{
+  ""items"": [
+    {
+      ""name"": ""BLACK PEPPER MEATBALL"",
+      ""price"": 76500
+    },
+    {
+      ""name"": ""QUARTO FORMAGGI PASTA"",
+      ""price"": 82500
+    },
+    {
+      ""name"": ""GREEN TEA WITH CRUMBLE"",
+      ""price"": 56000
+    },
+    {
+      ""name"": ""ORIGINAL BREWED TEA"",
+      ""price"": 46000,
+      ""quantity"": 2
+    }
+  ],
+  ""sub_total"": 261000,
+  ""service_charge"": {
+    ""rate"": 6,
+    ""amount"": 15660
+  },
+  ""discount"": {
+    ""rate"": 10,
+    ""amount"": 27666
+  },
+  ""total"": 304326
+}
+```",Invalid JSON,,,,Expecting value: line 1 column 1 (char 0),confirmed
+validation_84,schema_guided,"1 x
+HAZELNUT CHOCO MT (R)
+24,000
+PEARL (R)
+4,000
+1 x
+HAZELNUT CHOCO MT (R)
+24,000
+SUB TOTAL 52,000
+TOTAL SALES 52,000
+TOTAL ITEMS 2
+DEBIT BCA 52,000","{
+  ""items"": [
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": 1,
+      ""unit_price"": 24000,
+      ""line_total"": 24000
+    },
+    {
+      ""name"": ""PEARL (R)"",
+      ""quantity"": 1,
+      ""unit_price"": 4000,
+      ""line_total"": 4000
+    }
+  ],
+  ""subtotal"": 52000,
+  ""total"": 52000,
+  ""total_items"": 2,
+  ""currency"": ""R"",
+  ""payment"": {
+    ""cash_amount"": 52000
+  }
+}",Schema Error,,,,"1 validation error for ReceiptDocument
+total_items
+  Extra inputs are not permitted [type=extra_forbidden, input_value=2, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden",confirmed
+validation_84,schema_guided,"1 x
+HAZELNUT CHOCO MT (R)
+24,000
+PEARL (R)
+4,000
+1 x
+HAZELNUT CHOCO MT (R)
+24,000
+SUB TOTAL 52,000
+TOTAL SALES 52,000
+TOTAL ITEMS 2
+DEBIT BCA 52,000","{
+  ""items"": [
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": 1,
+      ""unit_price"": 24000,
+      ""line_total"": 24000
+    },
+    {
+      ""name"": ""PEARL (R)"",
+      ""quantity"": 1,
+      ""unit_price"": 4000,
+      ""line_total"": 4000
+    }
+  ],
+  ""subtotal"": 52000,
+  ""total"": 52000,
+  ""total_items"": 2,
+  ""currency"": ""R"",
+  ""payment"": {
+    ""cash_amount"": 52000
+  }
+}",Wrong Value,items[1].name,HAZELNUT CHOCO MT (R),PEARL (R),Extracted value differs from the reference.,detected
+validation_84,schema_guided,"1 x
+HAZELNUT CHOCO MT (R)
+24,000
+PEARL (R)
+4,000
+1 x
+HAZELNUT CHOCO MT (R)
+24,000
+SUB TOTAL 52,000
+TOTAL SALES 52,000
+TOTAL ITEMS 2
+DEBIT BCA 52,000","{
+  ""items"": [
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": 1,
+      ""unit_price"": 24000,
+      ""line_total"": 24000
+    },
+    {
+      ""name"": ""PEARL (R)"",
+      ""quantity"": 1,
+      ""unit_price"": 4000,
+      ""line_total"": 4000
+    }
+  ],
+  ""subtotal"": 52000,
+  ""total"": 52000,
+  ""total_items"": 2,
+  ""currency"": ""R"",
+  ""payment"": {
+    ""cash_amount"": 52000
+  }
+}",Wrong Value,items[1].line_total,24000,4000,Extracted value differs from the reference.,detected
+validation_35,schema_guided,"1
+BLACK PEPPER MEATBALL
+76,500
+1
+QUARTO FORMANGGI PASTA
+82,500
+1
+GREEN TEA WITH CRUMBLE
+56,000
+2
+ORIGINAL BREWED TEA
+46,000
+SUBTTL 261,000
+SVC CHG 6% 15,660
+PB1 10% 27,666
+TOTAL 304,326","{
+  ""items"": [
+    {
+      ""name"": ""BLACK PEPPER MEATBALL"",
+      ""quantity"": 1,
+      ""unit_price"": ""76500"",
+      ""line_total"": ""76500""
+    },
+    {
+      ""name"": ""QUARTO FORMANGGI PASTA"",
+      ""quantity"": 1,
+      ""unit_price"": ""82500"",
+      ""line_total"": ""82500""
+    },
+    {
+      ""name"": ""GREEN TEA WITH CRUMBLE"",
+      ""quantity"": 1,
+      ""unit_price"": ""56000"",
+      ""line_total"": ""56000""
+    },
+    {
+      ""name"": ""ORIGINAL BREWED TEA"",
+      ""quantity"": 2,
+      ""unit_price"": ""46000"",
+      ""line_total"": ""92000""
+    }
+  ],
+  ""subtotal"": ""261000"",
+  ""service_charge"": ""15660"",
+  ""discount_total"": ""27666"",
+  ""total"": ""304326""
+}",Wrong Value,items[3].line_total,46000,92000,Extracted value differs from the reference.,detected
+validation_84,few_shot,"1 x
+HAZELNUT CHOCO MT (R)
+24,000
+PEARL (R)
+4,000
+1 x
+HAZELNUT CHOCO MT (R)
+24,000
+SUB TOTAL 52,000
+TOTAL SALES 52,000
+TOTAL ITEMS 2
+DEBIT BCA 52,000","{
+  ""receipt_date"": null,
+  ""currency"": null,
+  ""items"": [
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""24000"",
+      ""line_total"": ""24000"",
+      ""discount"": null
+    },
+    {
+      ""name"": ""PEARL (R)"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""4000"",
+      ""line_total"": ""4000"",
+      ""discount"": null
+    }
+  ],
+  ""subtotal"": ""52000"",
+  ""tax"": null,
+  ""service_charge"": null,
+  ""discount_total"": null,
+  ""total"": ""52000"",
+  ""payment"": {
+    ""cash_amount"": null,
+    ""change_amount"": null
+  }
+}",Wrong Value,items[1].name,HAZELNUT CHOCO MT (R),PEARL (R),Extracted value differs from the reference.,detected
+validation_84,few_shot,"1 x
+HAZELNUT CHOCO MT (R)
+24,000
+PEARL (R)
+4,000
+1 x
+HAZELNUT CHOCO MT (R)
+24,000
+SUB TOTAL 52,000
+TOTAL SALES 52,000
+TOTAL ITEMS 2
+DEBIT BCA 52,000","{
+  ""receipt_date"": null,
+  ""currency"": null,
+  ""items"": [
+    {
+      ""name"": ""HAZELNUT CHOCO MT (R)"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""24000"",
+      ""line_total"": ""24000"",
+      ""discount"": null
+    },
+    {
+      ""name"": ""PEARL (R)"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""4000"",
+      ""line_total"": ""4000"",
+      ""discount"": null
+    }
+  ],
+  ""subtotal"": ""52000"",
+  ""tax"": null,
+  ""service_charge"": null,
+  ""discount_total"": null,
+  ""total"": ""52000"",
+  ""payment"": {
+    ""cash_amount"": null,
+    ""change_amount"": null
+  }
+}",Wrong Value,items[1].line_total,24000,4000,Extracted value differs from the reference.,detected
+validation_35,few_shot,"1
+BLACK PEPPER MEATBALL
+76,500
+1
+QUARTO FORMANGGI PASTA
+82,500
+1
+GREEN TEA WITH CRUMBLE
+56,000
+2
+ORIGINAL BREWED TEA
+46,000
+SUBTTL 261,000
+SVC CHG 6% 15,660
+PB1 10% 27,666
+TOTAL 304,326","{
+  ""receipt_date"": null,
+  ""currency"": null,
+  ""items"": [
+    {
+      ""name"": ""BLACK PEPPER MEATBALL"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""76500"",
+      ""line_total"": ""76500"",
+      ""discount"": null
+    },
+    {
+      ""name"": ""QUARTO FORMANGGI PASTA"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""82500"",
+      ""line_total"": ""82500"",
+      ""discount"": null
+    },
+    {
+      ""name"": ""GREEN TEA WITH CRUMBLE"",
+      ""quantity"": ""1"",
+      ""unit_price"": ""56000"",
+      ""line_total"": ""56000"",
+      ""discount"": null
+    },
+    {
+      ""name"": ""ORIGINAL BREWED TEA"",
+      ""quantity"": ""2"",
+      ""unit_price"": ""46000"",
+      ""line_total"": ""92000"",
+      ""discount"": null
+    }
+  ],
+  ""subtotal"": ""261000"",
+  ""tax"": null,
+  ""service_charge"": ""15660"",
+  ""discount_total"": ""-27666"",
+  ""total"": ""304326"",
+  ""payment"": {
+    ""cash_amount"": null,
+    ""change_amount"": null
+  }
+}",Wrong Value,items[3].line_total,46000,92000,Extracted value differs from the reference.,detected

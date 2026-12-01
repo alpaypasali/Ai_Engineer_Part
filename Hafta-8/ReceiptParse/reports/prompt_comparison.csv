@@ -1,0 +1,4 @@
+prompt_type,document_count,json_validity_rate,schema_validity_rate,total_exact_match,item_name_exact_match,line_total_exact_match,field_micro_precision,field_micro_recall,field_micro_f1,mean_latency,mean_input_tokens,mean_output_tokens,true_positives,false_positives,false_negatives,excluded_reference_fields,evaluable_reference_fields,selected_for_wednesday
+zero_shot,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.137424562301021,136.3,161.4,0,0,79,0,79,False
+schema_guided,10,1.0,0.9,0.9,0.9565217391304348,0.8260869565217391,0.9240506329113924,0.9240506329113924,0.9240506329113924,3.7672028075994604,1623.3,191.5,73,6,6,0,79,False
+few_shot,10,1.0,1.0,1.0,0.9565217391304348,0.9130434782608695,0.9620253164556962,0.9620253164556962,0.9620253164556962,4.3096194794998155,2276.3,216.3,76,3,3,0,79,True

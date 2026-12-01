@@ -5,7 +5,7 @@ Empty Text,document,100,0,0.0
 Duplicate Image,image,100,0,0.0
 Missing Menu,document,100,0,0.0
 Missing Total,document,100,3,3.0
-Missing Price,item,254,0,0.0
-Missing Quantity,item,254,0,0.0
+Missing Price,item,254,2,0.79
+Missing Quantity,item,254,8,3.15
 Missing Date Annotation,document,100,100,100.0
 Split Overlap,unique_image,100,0,0.0

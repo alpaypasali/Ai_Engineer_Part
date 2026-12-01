@@ -1,9 +1,9 @@
 field,evaluation_unit,total_records,available_records,missing_records,coverage_rate
-menu.nm,item,254,254,0,100.0
-menu.cnt,item,254,254,0,100.0
-menu.unitprice,item,254,254,0,100.0
-menu.price,item,254,254,0,100.0
-menu.discountprice,item,254,254,0,100.0
+menu.nm,item,254,252,2,99.21
+menu.cnt,item,254,246,8,96.85
+menu.unitprice,item,254,88,166,34.65
+menu.price,item,254,252,2,99.21
+menu.discountprice,item,254,10,244,3.94
 sub_total.subtotal_price,document,100,66,34,66.0
 sub_total.tax_price,document,100,44,56,44.0
 sub_total.service_price,document,100,14,86,14.0
