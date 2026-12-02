@@ -1,0 +1,13 @@
+document_id,prompt_type,check_name,item_index,expected,actual,difference,status,reason
+validation_84,few_shot,item_calculation,0.0,24000,24000,0,PASS,Calculation is consistent
+validation_84,few_shot,item_calculation,1.0,4000,4000,0,PASS,Calculation is consistent
+validation_84,few_shot,subtotal_calculation,,28000,52000,-24000,FAIL,Calculation is inconsistent
+validation_84,few_shot,total_calculation,,,52000,,NOT_VERIFIABLE,Missing total calculation fields
+validation_84,few_shot,cash_calculation,,,,,NOT_VERIFIABLE,Missing cash calculation fields
+validation_35,few_shot,item_calculation,0.0,76500,76500,0,PASS,Calculation is consistent
+validation_35,few_shot,item_calculation,1.0,82500,82500,0,PASS,Calculation is consistent
+validation_35,few_shot,item_calculation,2.0,56000,56000,0,PASS,Calculation is consistent
+validation_35,few_shot,item_calculation,3.0,92000,92000,0,PASS,Calculation is consistent
+validation_35,few_shot,subtotal_calculation,,,261000,,NOT_VERIFIABLE,Total discount may affect subtotal
+validation_35,few_shot,total_calculation,,,304326,,NOT_VERIFIABLE,Missing total calculation fields
+validation_35,few_shot,cash_calculation,,,,,NOT_VERIFIABLE,Missing cash calculation fields

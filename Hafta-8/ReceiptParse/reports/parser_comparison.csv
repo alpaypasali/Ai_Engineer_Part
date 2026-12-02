@@ -1,0 +1,4 @@
+prompt_type,old_json_valid,new_json_valid,new_schema_valid
+zero_shot,0.0,1.0,0.0
+schema_guided,1.0,1.0,0.9
+few_shot,1.0,1.0,1.0
