@@ -1,0 +1,3 @@
+method,first_output_time,total_time,json_valid,schema_valid
+invoke,3.347201460999713,3.347201460999713,True,True
+stream,0.03545395999935863,3.1029639919997862,True,True

@@ -1,0 +1,97 @@
+document_id,field,predicted_value,grounding_status
+validation_2,items.name,S-Ovaltine 50%,SUPPORTED
+validation_2,items.line_total,20000,SUPPORTED
+validation_2,subtotal,18181,SUPPORTED
+validation_2,tax,,NOT_VERIFIABLE
+validation_2,total,20000,SUPPORTED
+validation_2,receipt_date,,NOT_VERIFIABLE
+validation_2,currency,,NOT_VERIFIABLE
+validation_84,items.name,HAZELNUT CHOCO MT (R),SUPPORTED
+validation_84,items.name,PEARL (R),SUPPORTED
+validation_84,items.line_total,24000,SUPPORTED
+validation_84,items.line_total,4000,SUPPORTED
+validation_84,subtotal,52000,SUPPORTED
+validation_84,tax,,NOT_VERIFIABLE
+validation_84,total,52000,SUPPORTED
+validation_84,receipt_date,,NOT_VERIFIABLE
+validation_84,currency,,NOT_VERIFIABLE
+validation_72,items.name,STIX CINNAMON,SUPPORTED
+validation_72,items.name,TRIPPLE CHEESE,SUPPORTED
+validation_72,items.line_total,19000,SUPPORTED
+validation_72,items.line_total,17000,SUPPORTED
+validation_72,subtotal,36000,SUPPORTED
+validation_72,tax,,NOT_VERIFIABLE
+validation_72,total,36000,SUPPORTED
+validation_72,receipt_date,,NOT_VERIFIABLE
+validation_72,currency,,NOT_VERIFIABLE
+validation_8,items.name,TALAM UNGU,SUPPORTED
+validation_8,items.name,MIKA KECIL,SUPPORTED
+validation_8,items.line_total,19500,SUPPORTED
+validation_8,items.line_total,0,SUPPORTED
+validation_8,subtotal,11700,SUPPORTED
+validation_8,tax,,NOT_VERIFIABLE
+validation_8,total,11700,SUPPORTED
+validation_8,receipt_date,,NOT_VERIFIABLE
+validation_8,currency,,NOT_VERIFIABLE
+validation_35,items.name,BLACK PEPPER MEATBALL,SUPPORTED
+validation_35,items.name,QUARTO FORMANGGI PASTA,SUPPORTED
+validation_35,items.name,GREEN TEA WITH CRUMBLE,SUPPORTED
+validation_35,items.name,ORIGINAL BREWED TEA,SUPPORTED
+validation_35,items.line_total,76500,SUPPORTED
+validation_35,items.line_total,82500,SUPPORTED
+validation_35,items.line_total,56000,SUPPORTED
+validation_35,items.line_total,92000,UNSUPPORTED
+validation_35,subtotal,261000,SUPPORTED
+validation_35,tax,,NOT_VERIFIABLE
+validation_35,total,304326,SUPPORTED
+validation_35,receipt_date,,NOT_VERIFIABLE
+validation_35,currency,,NOT_VERIFIABLE
+validation_28,items.name,ELEPHANT READ BEAN,SUPPORTED
+validation_28,items.name,chapsal twister donnut,SUPPORTED
+validation_28,items.line_total,12000,SUPPORTED
+validation_28,items.line_total,10000,SUPPORTED
+validation_28,subtotal,22000,SUPPORTED
+validation_28,tax,,NOT_VERIFIABLE
+validation_28,total,22000,SUPPORTED
+validation_28,receipt_date,,NOT_VERIFIABLE
+validation_28,currency,,NOT_VERIFIABLE
+validation_63,items.name,ISI CAMPUR,SUPPORTED
+validation_63,items.name,A.MINERAL BOTOL,SUPPORTED
+validation_63,items.line_total,43636,SUPPORTED
+validation_63,items.line_total,8000,NOT_VERIFIABLE
+validation_63,subtotal,51636,SUPPORTED
+validation_63,tax,5164,SUPPORTED
+validation_63,total,56800,SUPPORTED
+validation_63,receipt_date,,NOT_VERIFIABLE
+validation_63,currency,,NOT_VERIFIABLE
+validation_14,items.name,Arem Arem,SUPPORTED
+validation_14,items.name,Kroket,SUPPORTED
+validation_14,items.line_total,24000,NOT_VERIFIABLE
+validation_14,items.line_total,12000,NOT_VERIFIABLE
+validation_14,subtotal,36000,NOT_VERIFIABLE
+validation_14,tax,3600,NOT_VERIFIABLE
+validation_14,total,39600,NOT_VERIFIABLE
+validation_14,receipt_date,,NOT_VERIFIABLE
+validation_14,currency,Rp,SUPPORTED
+validation_90,items.name,REGULAR,SUPPORTED
+validation_90,items.line_total,70000.00,SUPPORTED
+validation_90,subtotal,70000.00,SUPPORTED
+validation_90,tax,,NOT_VERIFIABLE
+validation_90,total,70000.00,SUPPORTED
+validation_90,receipt_date,,NOT_VERIFIABLE
+validation_90,currency,,NOT_VERIFIABLE
+validation_81,items.name,SURIMI,SUPPORTED
+validation_81,items.name,CREAMY CHK CLS FTC,SUPPORTED
+validation_81,items.name,MIX 4FUN CHOCOLATE,SUPPORTED
+validation_81,items.name,GREEN ITSODA PITCHER,SUPPORTED
+validation_81,items.name,SC/R GRILLED STEAK,SUPPORTED
+validation_81,items.line_total,29091,SUPPORTED
+validation_81,items.line_total,42727,SUPPORTED
+validation_81,items.line_total,19091,SUPPORTED
+validation_81,items.line_total,60909,SUPPORTED
+validation_81,items.line_total,99091,SUPPORTED
+validation_81,subtotal,250909,SUPPORTED
+validation_81,tax,25091,SUPPORTED
+validation_81,total,276000,SUPPORTED
+validation_81,receipt_date,,NOT_VERIFIABLE
+validation_81,currency,,NOT_VERIFIABLE
