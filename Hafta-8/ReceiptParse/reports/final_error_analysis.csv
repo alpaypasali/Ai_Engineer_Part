@@ -1,0 +1,6 @@
+document_id,error_category,description,true_positive,false_positive,false_negative,financial_status,requires_review,review_reasons,limitation
+test_70,INVALID_JSON,Model output could not be parsed as JSON.,0,0,20,NOT_VERIFIABLE,True,INVALID_JSON,Raw response unavailable. Exact parsing failure unknown.
+test_41,INVALID_AMOUNT,JSON parsing succeeded but monetary normalization failed.,0,0,21,NOT_VERIFIABLE,True,INVALID_AMOUNT,Raw response unavailable. Invalid monetary field unknown.
+test_85,WRONG_NUMERIC_VALUE,Line totals were interpreted as unit prices and multiplied again. Monetary separators were not normalized correctly.,22,12,12,FAIL,True,FINANCIAL_MISMATCH,Extraction and monetary normalization errors affect the same metrics.
+test_99,EXTRA_ITEM,Six nested sub-items were extracted as independent main items.,4,18,0,FAIL,True,FINANCIAL_MISMATCH,"Flat item schema, missing rounding field and limited payment representation."
+test_29,HIERARCHICAL_ITEM_ERROR,Two nested items were extracted as main items and one quantity was incorrect. The document was accepted without human review.,10,15,9,NOT_VERIFIABLE,False,,Positional matching and review policy limitations.

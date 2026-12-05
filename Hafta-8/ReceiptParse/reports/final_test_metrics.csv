@@ -1,0 +1,2 @@
+total_documents,json_validity_rate,schema_validity_rate,total_exact_match,item_name_exact_match,quantity_exact_match,line_total_exact_match,field_precision,field_recall,field_micro_f1,human_review_rate,mean_latency,true_positive,false_positive,false_negative,evaluable_reference_fields,missing_reference_fields,not_verifiable_reference_fields
+100,0.99,0.89,0.7125,0.7928286852589641,0.8357487922705314,0.5801886792452831,0.7582417582417582,0.736,0.7469553450608931,0.66,6.022792200060003,552,176,198,750,104,62
