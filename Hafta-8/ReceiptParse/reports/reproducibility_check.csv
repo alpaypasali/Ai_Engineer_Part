@@ -1,0 +1,14 @@
+check,expected,actual,status,json_output_valid,json_valid,schema_valid,financial_status,requires_review,review_reasons,return_code
+model,qwen2.5:7b,qwen2.5:7b,PASS,,,,,,,
+temperature,0,0.0,PASS,,,,,,,
+seed,42,42,PASS,,,,,,,
+context_window,4096,4096,PASS,,,,,,,
+max_output_tokens,1024,1024,PASS,,,,,,,
+chain_structure,ChatPromptTemplate -> ChatOllama -> StrOutputParser,ChatPromptTemplate -> ChatOllama -> StrOutputParser,PASS,,,,,,,
+schema,V1.1,V1.1,PASS,,,,,,,
+few_shot_example_1,Record actual source configuration,"{""input"": ""\nCOFFEE\n1 x 15000\n15000\nTOTAL 15000\n"", ""output"": ""{\n  \""receipt_date\"": null,\n  \""currency\"": null,\n  \""items\"": [\n    {\n      \""name\"": \""COFFEE\"",\n      \""quantity\"": \""1\"",\n      \""unit_price\"": \""15000\"",\n      \""line_total\"": \""15000\"",\n      \""discount\"": null\n    }\n  ],\n  \""subtotal\"": null,\n  \""tax\"": null,\n  \""service_charge\"": null,\n  \""discount_total\"": null,\n  \""total\"": \""15000\"",\n  \""payment\"": {\n    \""cash_amount\"": null,\n    \""change_amount\"": null\n  }\n}""}",RECORDED,,,,,,,
+few_shot_example_2,Record actual source configuration,"{""input"": ""\nPIZZA\n2 x 35000\n70000\nTOTAL 70000\n"", ""output"": ""{\n  \""receipt_date\"": null,\n  \""currency\"": null,\n  \""items\"": [\n    {\n      \""name\"": \""PIZZA\"",\n      \""quantity\"": \""2\"",\n      \""unit_price\"": \""35000\"",\n      \""line_total\"": \""70000\"",\n      \""discount\"": null\n    }\n  ],\n  \""subtotal\"": null,\n  \""tax\"": null,\n  \""service_charge\"": null,\n  \""discount_total\"": null,\n  \""total\"": \""70000\"",\n  \""payment\"": {\n    \""cash_amount\"": null,\n    \""change_amount\"": null\n  }\n}""}",RECORDED,,,,,,,
+cli_sample_receipt,Parseable JSON with validation results,VALIDATED,PASS,True,True,True,NOT_VERIFIABLE,False,[],0.0
+cli_train_103,Parseable JSON with validation results,REQUIRES_REVIEW,PASS,True,True,True,FAIL,True,['FINANCIAL_MISMATCH'],0.0
+cli_train_333,Parseable JSON with validation results,REQUIRES_REVIEW,PASS,True,True,True,NOT_VERIFIABLE,True,['INSUFFICIENT_INFORMATION'],0.0
+cli_train_527,Parseable JSON with validation results,REQUIRES_REVIEW,PASS,True,True,True,NOT_VERIFIABLE,True,['INSUFFICIENT_INFORMATION'],0.0

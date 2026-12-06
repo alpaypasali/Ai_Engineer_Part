@@ -1,0 +1,16 @@
+file_name,exists,status
+src/schemas.py,True,AVAILABLE
+src/extraction.py,True,AVAILABLE
+predict.py,True,AVAILABLE
+configs/receipt_schema_v1_1.json,True,AVAILABLE
+reports/prompt_comparison.csv,True,AVAILABLE
+reports/parser_comparison.csv,True,AVAILABLE
+reports/pipeline_results.csv,True,AVAILABLE
+reports/chunking_comparison.csv,True,AVAILABLE
+reports/source_grounding_summary.csv,True,AVAILABLE
+reports/final_test_predictions.jsonl,True,AVAILABLE
+reports/final_test_metrics.csv,True,AVAILABLE
+reports/final_error_analysis.csv,True,AVAILABLE
+figures/cli_valid_receipt.png,True,AVAILABLE
+figures/cli_missing_information.png,True,AVAILABLE
+figures/cli_empty_input.png,True,AVAILABLE
