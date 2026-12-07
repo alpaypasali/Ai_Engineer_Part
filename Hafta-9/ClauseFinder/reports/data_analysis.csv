@@ -1,0 +1,43 @@
+﻿dataset,metric,value
+corpus,missing_values,0.0
+queries,missing_values,0.0
+qrels,missing_values,0.0
+corpus,empty_text,0.0
+queries,empty_query,0.0
+corpus,duplicate_ids,0.0
+queries,duplicate_ids,0.0
+corpus,duplicate_text,0.0
+queries,duplicate_questions,2.0
+qrels,invalid_query_reference,0.0
+qrels,invalid_corpus_reference,0.0
+qrels,invalid_relevance_score,0.0
+corpus,unique_document_names,3.0
+corpus,unique_titles,1.0
+corpus,identified_contract_types,3.0
+contract_distribution,Hasılat Paylaşım Sözleşmesi,157.0
+contract_distribution,Enerji Satış Sözleşmesi,63.0
+contract_distribution,Banka Hesap Rehni Sözleşmesi,52.0
+corpus_characters,min,29.0
+corpus_words,min,3.0
+query_characters,min,22.0
+query_words,min,4.0
+corpus_characters,max,2557.0
+corpus_words,max,319.0
+query_characters,max,121.0
+query_words,max,15.0
+corpus_characters,mean,421.3382
+corpus_words,mean,53.1949
+query_characters,mean,58.3787
+query_words,mean,7.5441
+corpus_characters,median,337.5
+corpus_words,median,43.5
+query_characters,median,56.0
+query_words,median,7.0
+corpus_characters,std,312.7273
+corpus_words,std,39.883
+query_characters,std,18.2401
+query_words,std,2.2903
+corpus_characters,P95,1017.7
+corpus_words,P95,129.25
+query_characters,P95,93.45
+query_words,P95,12.0

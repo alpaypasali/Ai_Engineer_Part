@@ -1,0 +1,6 @@
+﻿test_name,status,error
+Corpus Integrity Test,PASS,
+Query Integrity Test,PASS,
+Qrels Integrity Test,PASS,
+Ground Truth Mapping Test,PASS,
+Split Leakage Test,PASS,
