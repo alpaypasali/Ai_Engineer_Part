@@ -1,0 +1,11 @@
+﻿category,metric,value
+token_statistics,Minimum,10.0
+token_statistics,Maximum,576.0
+token_statistics,Mean,97.9265
+token_statistics,Median,78.0
+token_statistics,Standard Deviation,74.8933
+token_statistics,P95,235.9
+token_distribution,1-250,260.0
+token_distribution,251-500,11.0
+token_distribution,501-750,1.0
+token_distribution,751+,0.0

@@ -1,0 +1,5 @@
+﻿configuration,original_corpus_count,total_chunk_count,split_document_count,mean_chunk_tokens,median_chunk_tokens,maximum_chunk_tokens,total_tokens,token_overhead_pct,parent_coverage_pct
+original,272,272,0,97.9265,78.0,576,26636,0.0,100.0
+250,272,285,12,95.7228,81.0,250,27281,2.4215,100.0
+500,272,273,1,97.7509,78.0,497,26686,0.1877,100.0
+750,272,272,0,97.9265,78.0,576,26636,0.0,100.0
