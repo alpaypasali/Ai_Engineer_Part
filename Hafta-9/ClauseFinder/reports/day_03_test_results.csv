@@ -1,0 +1,6 @@
+﻿test_name,status,error
+Embedding Integrity Test,PASS,
+Vector Normalization Test,PASS,
+Vector Store Integrity Test,PASS,
+Retrieval Output Test,PASS,
+Evaluation Metric Test,PASS,

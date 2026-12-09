@@ -1,0 +1,5 @@
+﻿configuration,chunk_count,embedding_dimension,embedding_time_seconds,mean_vector_norm,embedding_memory_mib
+original,272,1024,2.9523,1.0,1.0625
+250,285,1024,2.6298,1.0,1.11328125
+500,273,1024,2.8084,1.0,1.06640625
+750,272,1024,2.8861,1.0,1.0625

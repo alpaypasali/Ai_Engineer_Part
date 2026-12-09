@@ -1,0 +1,14 @@
+{
+    "embedding_model": "BAAI/bge-m3",
+    "embedding_dimension": 1024,
+    "normalize_embeddings": true,
+    "selected_configuration": "original",
+    "chunk_size": null,
+    "chunk_overlap": 0,
+    "index_type": "IndexFlatIP",
+    "similarity_metric": "cosine_via_inner_product",
+    "top_k": 5,
+    "selection_metric": "validation_recall_at_5",
+    "validation_recall_at_5": 1.0,
+    "validation_mrr_at_5": 0.8899470899470899
+}
