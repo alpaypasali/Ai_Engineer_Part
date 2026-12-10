@@ -1,0 +1,5 @@
+﻿query_id,question,total_citations,valid_source_ids,valid_quotes,invalid_source_ids,unsupported_quotes,citation_id_validity_rate,quote_support_rate
+6917a9679cfc188fb24d1197,"İdare, onay süreçlerini iş programlarında sapmalara yol açmayacak şekilde nasıl işletecektir?",1,1,1,0,0,1.0,1.0
+6917a8079cfc188fb24d110b,Görevli Şirketin sorumlulukları nelerdir?,5,5,5,0,0,1.0,1.0
+6917a9879cfc188fb24d11a5,Kesin teminat verilmediğinde ne olur?,1,1,1,0,0,1.0,1.0
+OVERALL,All evaluated queries,7,7,7,0,0,1.0,1.0

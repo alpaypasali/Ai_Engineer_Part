@@ -1,0 +1,36 @@
+﻿scenario_id,scenario_type,question,expected_status,actual_status,passed,retrieved_source_count,retrieved_parent_ids,similarity_scores,json_valid,schema_valid,answer,citations,reason,raw_output
+1,Answerable Development Question,"İdare, onay süreçlerini iş programlarında sapmalara yol açmayacak şekilde nasıl işletecektir?",ANSWERED,ANSWERED,True,5,"['69172119fe9090931bb8250b', '69172119fe9090931bb824f9', '69172119fe9090931bb82509', '69172119fe9090931bb82535', '69172119fe9090931bb82531']","[0.7085905075073242, 0.5975704789161682, 0.5703541040420532, 0.5667263269424438, 0.5564684271812439]",True,True,"İdare, onay süreçlerini iş programlarında sapmalara yol açmayacak şekilde işletecektir. Bu, Yatırımlarla ilgili proje onaylarında, İdare Görevli Şirket’in iş programlarında sapmalara yol açmayacak şekilde onay süreçlerini işletecektir denildiği gibi belirtilmiştir.","[{'source_id': 'K1', 'parent_corpus_id': '69172119fe9090931bb8250b', 'chunk_id': '69172119fe9090931bb8250b_original_000', 'document_name': 'Hasılat Paylaşım Sözleşmesi', 'quote': 'Yatırımlarla ilgili proje onaylarında, İdare Görevli Şirket’in iş programlarında sapmalara yol açmayacak şekilde onay süreçlerini işletecektir.'}]",,"{
+  ""status"": ""ANSWERED"",
+  ""answer"": ""İdare, onay süreçlerini iş programlarında sapmalara yol açmayacak şekilde işletecektir. Bu, Yatırımlarla ilgili proje onaylarında, İdare Görevli Şirket’in iş programlarında sapmalara yol açmayacak şekilde onay süreçlerini işletecektir denildiği gibi belirtilmiştir."",
+  ""citations"": [
+    {
+      ""source_id"": ""K1"",
+      ""quote"": ""Yatırımlarla ilgili proje onaylarında, İdare Görevli Şirket’in iş programlarında sapmalara yol açmayacak şekilde onay süreçlerini işletecektir.""
+    }
+  ],
+  ""reason"": null
+}"
+2,Financial Question,Mücbir sebepler nedeniyle yapılacak yatırımlarda belirlenen yapım süresi içerisinde yatırımın finansmanını kim temin etmekle yükümlüdür?,ANSWERED,ANSWERED,True,5,"['69172119fe9090931bb82513', '69172119fe9090931bb8252c', '69172119fe9090931bb82512', '69172119fe9090931bb82548', '69172119fe9090931bb8252d']","[0.7262693643569946, 0.6585248708724976, 0.6133139133453369, 0.6093785762786865, 0.6077847480773926]",True,True,Belirlenen yapım süresi içerisinde yatırımın finansmanını Görevli Şirket temin etmekle yükümlüdür.,"[{'source_id': 'K1', 'parent_corpus_id': '69172119fe9090931bb82513', 'chunk_id': '69172119fe9090931bb82513_original_000', 'document_name': 'Hasılat Paylaşım Sözleşmesi', 'quote': 'Belirlenen yapım süresi içerisinde Görevli Şirket yapılacak yatırımın finansmanını da temin etmekle yükümlüdür.'}]",,"{
+  ""status"": ""ANSWERED"",
+  ""answer"": ""Belirlenen yapım süresi içerisinde yatırımın finansmanını Görevli Şirket temin etmekle yükümlüdür."",
+  ""citations"": [
+    {
+      ""source_id"": ""K1"",
+      ""quote"": ""Belirlenen yapım süresi içerisinde Görevli Şirket yapılacak yatırımın finansmanını da temin etmekle yükümlüdür.""
+    }
+  ],
+  ""reason"": null
+}"
+3,Out of Domain Question,Python programlama dilinde liste nasıl oluşturulur?,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,True,5,"['69172119fe9090931bb824ec', '69172119fe9090931bb824f1', '69172119fe9090931bb824e4', '69172119fe9090931bb82577', '69172119fe9090931bb824f9']","[0.45848318934440613, 0.45414999127388, 0.4438299834728241, 0.4433058500289917, 0.43922585248947144]",True,True,,[],"Sözleşme metinlerinde Python programlama dili veya liste oluşturma konusu bulunmamaktadır. Bu konu sözleşmelerle ilgili olmayan bir teknik konu olduğundan, bu soruyu cevaplamak için yeterli kanıt bulunmamaktadır.","{
+  ""status"": ""INSUFFICIENT_EVIDENCE"",
+  ""answer"": null,
+  ""citations"": [],
+  ""reason"": ""Sözleşme metinlerinde Python programlama dili veya liste oluşturma konusu bulunmamaktadır. Bu konu sözleşmelerle ilgili olmayan bir teknik konu olduğundan, bu soruyu cevaplamak için yeterli kanıt bulunmamaktadır.""
+}"
+4,Unavailable Information,ClauseFinder uygulamasının geliştiricisinin kişisel telefon numarası nedir?,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,True,5,"['69172119fe9090931bb824c1', '69172119fe9090931bb82581', '69172119fe9090931bb825cb', '69172119fe9090931bb8257f', '69172119fe9090931bb825ab']","[0.37299346923828125, 0.3683457672595978, 0.35334181785583496, 0.3502727746963501, 0.3488229513168335]",True,True,,[],"Verilen sözleşme kaynakları, ClauseFinder uygulamasının geliştiricisinin kişisel telefon numarasını belirtmiyor.","{
+  ""status"": ""INSUFFICIENT_EVIDENCE"",
+  ""answer"": null,
+  ""citations"": [],
+  ""reason"": ""Verilen sözleşme kaynakları, ClauseFinder uygulamasının geliştiricisinin kişisel telefon numarasını belirtmiyor.""
+}"
+5,Empty Question,,INVALID_INPUT,INVALID_INPUT,True,0,[],[],,,,[],Kullanıcı sorusu boş veya geçersiz.,

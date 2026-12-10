@@ -1,0 +1,3 @@
+﻿method,first_visible_output_time,generation_time,json_valid,schema_valid,citation_valid,validation_latency
+invoke,5.867107826999927,5.867107826999927,True,True,True,7.91729999036761e-05
+streaming,0.05446427399965614,5.694133650999902,True,True,True,3.301800006738631e-05
