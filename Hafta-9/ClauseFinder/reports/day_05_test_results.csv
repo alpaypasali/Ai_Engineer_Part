@@ -1,0 +1,6 @@
+﻿test_name,status,error
+Final Evaluation Integrity Test,PASS,
+Final Prediction Integrity Test,FAIL,FileNotFoundError: File /home/pasali/Desktop/Data/AI-Engineer/Hafta-9/ClauseFinder/reports/final_rag_predictions.jsonl does not exist
+Answer Formatting Test,PASS,
+Abstention Formatting Test,PASS,
+Chatbot Callback Test,PASS,

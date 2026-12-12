@@ -1,0 +1,15 @@
+﻿metric,numerator,denominator,value,unit
+Total Queries,5.0,,5.0,count
+Answered Count,3.0,,3.0,count
+Insufficient Evidence Count,1.0,,1.0,count
+Unverified Answer Count,1.0,,1.0,count
+Answer Rate,3.0,5.0,0.6,ratio
+JSON Validity,5.0,5.0,1.0,ratio
+Schema Validity,5.0,5.0,1.0,ratio
+Citation ID Validity,8.0,8.0,1.0,ratio
+Quote Support Rate,7.0,8.0,0.875,ratio
+Answer Correctness,0.0,3.0,0.0,ratio
+Faithfulness,0.0,3.0,0.0,ratio
+Complete Answer Rate,0.0,3.0,0.0,ratio
+Abstention Appropriateness,5.0,5.0,1.0,ratio
+Mean End-to-End Latency,90.52994828600004,5.0,18.105989657200006,seconds

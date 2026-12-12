@@ -1,0 +1,4 @@
+﻿scenario,question,expected_status,actual_status,result
+Answer Demo,"İdare, onay süreçlerini iş programlarında sapmalara yol açmayacak şekilde nasıl işletecektir?",ANSWERED,ANSWERED,PASS
+Source Demo,Mücbir sebepler nedeniyle yapılacak yatırımlarda belirlenen yapım süresi içerisinde yatırımın finansmanını kim temin etmekle yükümlüdür?,ANSWERED or Justified Abstention,ANSWERED,PASS
+Abstention Demo,Python programlama dilinde liste nasıl oluşturulur?,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,PASS
