@@ -69,7 +69,16 @@ with gr.Blocks(title="ClauseFinder TR") as demo:
         "Türkçe sözleşme sorularınızı kaynaklarıyla yanıtlayan eğitim amaçlı "
         "bir RAG prototipidir. Yanıtlar hatalı veya eksik olabilir; "
         "hukuki danışmanlık amacı taşımaz.\n\n"
-        "Her sorunuzu önceki mesajlardan bağımsız ve açık şekilde yazın."
+        "**Kullanım açıklaması:** ClauseFinder her soruyu bağımsız olarak "
+        "değerlendirir. Sorunuzda sözleşme türünü, ilgili hükmü ve öğrenmek "
+        "istediğiniz bilgiyi açıkça belirtin. Önceki konuşmalar model "
+        "tarafından kullanılmaz.\n\n"
+        "**Örnek sorular:**\n\n"
+        "- Faturaya yazılı itiraz süresi ne kadardır?\n"
+        "- Hasılat Paylaşım Sözleşmesinde yatırımın finansmanından "
+        "hangi taraf sorumludur?\n"
+        "- Banka Hesap Rehni Sözleşmesinde tebligata ilişkin "
+        "hangi hükümler bulunmaktadır?"
     )
     chatbot = gr.Chatbot(label="Sohbet", height=500)
     with gr.Row():

@@ -1,0 +1,27 @@
+﻿check_name,expected,actual,status
+Dataset,newmindai/contract-retrieval,UNVERIFIED,UNVERIFIED
+Dataset Revision,5662aab425f5f6d093fa2fc278cb7eccee847d94,UNVERIFIED,UNVERIFIED
+Corpus Count,272,272,PASS
+Embedding Model,BAAI/bge-m3,BAAI/bge-m3,PASS
+Embedding Dimension,1024,1024,PASS
+Normalize Embeddings,True,True,PASS
+Chunking Configuration,Original,Original,PASS
+FAISS Index,IndexFlatIP,IndexFlatIP,PASS
+FAISS Index Count,272,272,PASS
+Top-K,5,5,PASS
+LLM,qwen2.5:7b,qwen2.5:7b,PASS
+Temperature,0,0,PASS
+Seed,42,42,PASS
+Context Window,8192,8192,PASS
+Maximum Output Tokens,1024,1024,PASS
+Similarity Threshold,None,None,PASS
+LLM Memory,Disabled,Disabled,PASS
+Standalone Application,Running,Running,PASS
+BGE-M3 Loading,Loaded,Loaded,PASS
+FAISS Index Loading,Loaded,Loaded,PASS
+Ollama Connection,Working,Working,PASS
+Gradio Interface,Running,Running,PASS
+Notebook Dependency,None,None,PASS
+Demo Scenario 1,ANSWERED,ANSWERED,PASS
+Demo Scenario 2,Answer or justified abstention,ANSWERED,PASS
+Demo Scenario 3,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,PASS
